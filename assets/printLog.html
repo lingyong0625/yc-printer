@@ -333,7 +333,7 @@
         created() {
           this.fetchLogs();
           ipcRenderer.on("print-logs", (event, { rows, total }) => {
-            this.logs = rows;
+            this.logs = rows.slice(0).reverse();
             this.tableOptions.total = total;
           });
         },
