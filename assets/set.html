@@ -156,17 +156,17 @@
         el: "#app",
         data: () => {
           return {
-            setTab: "basicSet",
+            setTab: "advancedSet",
             tabs: [
               {
                 label: "基础设置",
                 name: "basicSet",
                 height: 600,
               },
-              {
-                label: "中转设置",
-                name: "transitSet",
-              },
+              // {
+              //   label: "中转设置",
+              //   name: "transitSet",
+              // },
               {
                 label: "高级设置",
                 name: "advancedSet",
@@ -338,7 +338,7 @@
                       }
                     },
                   },
-                  display: this.setTab === "basicSet",
+                  display: false && this.setTab === "basicSet",
                 },
                 {
                   label: "日志路径",
