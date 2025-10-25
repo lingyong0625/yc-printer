@@ -175,12 +175,12 @@
             // 设置值
             formData: {
               port: 17521,
-              token: "",
+              token: "yc-client-print",
               pluginVersion: "",
               openAtLogin: false,
               openAsHidden: false,
               connectTransit: false,
-              nickName: "",
+              nickName: "yc_printer",
               transitUrl: "",
               transitToken: "",
               allowNotify: false,
@@ -228,6 +228,7 @@
                   attrs: {
                     min: 10000,
                     max: 65535,
+                    disabled: true,
                     controls: false,
                     placeholder: "请输入10000-65535之间的端口号(17521)",
                   },
@@ -248,6 +249,7 @@
                   attrs: {
                     minlength: 5,
                     maxlength: 32,
+                    disabled: true,
                     placeholder: "请输入5-32个字符作为TOKEN",
                   },
                   display: this.setTab === "basicSet",
@@ -266,6 +268,7 @@
                   is: "el-input",
                   content: "yc_printer",
                   attrs: {
+                    disabled: true,
                     placeholder: "请输入便于识别的别名",
                   },
                   tips: "方便识别的友好名称",
