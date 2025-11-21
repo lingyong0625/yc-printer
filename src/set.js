@@ -120,7 +120,7 @@ function setConfig(event, data) {
           fs.mkdirSync(pdfPath, { recursive: true });
           pdfPath = path.join(data.pdfPath, "blob_pdf");
           fs.mkdirSync(pdfPath, { recursive: true });
-          pdfPath = path.join(data.pdfPath, "hiprint");
+          pdfPath = path.join(data.pdfPath, "ycprint");
           fs.mkdirSync(pdfPath, { recursive: true });
         } catch {
           dialog.showMessageBox(SET_WINDOW, {

@@ -377,7 +377,7 @@ function initServeEvent(server) {
         let msg = Object.assign(
           {
             "operation-attributes-tag": {
-              "requesting-user-name": "hiPrint",
+              "requesting-user-name": "ycPrint",
             },
           },
           message,
@@ -609,7 +609,7 @@ function initClientEvent() {
       let msg = Object.assign(
         {
           "operation-attributes-tag": {
-            "requesting-user-name": "hiPrint",
+            "requesting-user-name": "ycPrint",
           },
         },
         message,

@@ -264,7 +264,7 @@ async function createWindow() {
         global.SOCKET_CLIENT = ioClient(store.get("transitUrl"), {
           transports: ["websocket"],
           query: {
-            client: "electron-hiprint",
+            client: "electron-ycprint",
           },
           auth: {
             token: store.get("transitToken"),
@@ -357,7 +357,7 @@ function initTray() {
   APP_TRAY = new Tray(trayPath);
 
   // 托盘提示标题
-  APP_TRAY.setToolTip("hiprint");
+  APP_TRAY.setToolTip("ycprint");
 
   // 托盘菜单
   const trayMenuTemplate = [

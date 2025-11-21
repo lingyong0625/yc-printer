@@ -137,7 +137,7 @@ function initPrintEvent() {
     if (isPdf) {
       const pdfPath = path.join(
         store.get("pdfPath") || os.tmpdir(),
-        "hiprint",
+        "ycprint",
         dayjs().format(`YYYY_MM_DD HH_mm_ss_`) + `${uuidv7()}.pdf`,
       );
       fs.mkdirSync(path.dirname(pdfPath), {
